@@ -6,7 +6,7 @@ authors:
 description: "Pathfinder Community x BangPypers Meetup"
 categories: [ meetup, talks, AI, Robotics ]
 image: "https://secure.meetupstatic.com/photos/event/d/0/1/0/highres_537233264.webp"
-featured: true
+featured: false
 ---
 
 The [November BangPypers](https://www.meetup.com/bangpypers/events/312819340/) meetup was held at the [Automation Anywhere](https://www.linkedin.com/company/automation-anywhere) office on Palace Road, Bengaluru, in collaboration with the [Pathfinder Community](https://community.automationanywhere.com/bengaluru-chapter-85088). The day was all about AI and robotics, with talks covering expressive robots, production-ready MCP tools and robot simulation from natural language.
